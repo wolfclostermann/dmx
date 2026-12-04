@@ -1,0 +1,13 @@
+[package]
+name = "dmx_tui"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.104"
+crossterm = "0.29.0"
+directories = "6.0.0"
+ratatui = "0.30.2"
+serde = { version = "1.0.229", features = ["derive"] }
+serialport = "4.10.1"
+toml = "1.1.8"
